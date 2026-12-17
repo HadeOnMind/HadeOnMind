@@ -24,5 +24,17 @@ I'm currently shifting gears from troubleshooting to building, with my sights se
 - **Hobbies:** Reading & playing Volleyball 🏐📚
 - **My biggest time-wasting nemesis (Music):** Currently on repeat—*Movements, Between Friends, EDEN, PorchLight,* and *Nothing But Thieves*. 🎧
 
+## Stats    
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=HadeOnMind&theme=dark)](https://git.io/streak-stats)
+
+## Links
+
+- [Linkeding](www.linkedin.com/in/jhojan-restrepo-pareja-a0b549351)🪏
+- [Small Cps-Counter Project](fluid-cps-counter.vercel.app)🖱️
+- [Bookshelf Project](next-bookshelf-umber.vercel.app)📖
+
 Thanks for stopping by!!! 🚀
+
+
+
 
