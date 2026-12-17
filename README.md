@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey there, I'm Jhojan! 👋
 
-<!--
-**HadeOnMind/HadeOnMind** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my personal and small corner of GitHub! I'm a **Systems Engineering student** and a tech support veteran from Colombia with a huge curiosity for how things work—and how to keep them running securely.
 
-Here are some ideas to get you started:
+I'm currently shifting gears from troubleshooting to building, with my sights set on **Cybersecurity, DevOps, and SysAdmin skills**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 What I'm Building
+- **Bitácora (My Big Dream Project):** A creative note-taking and drawing notebook designed for writers, filmmakers, and designers to organize worlds, creatures, and ideas using custom hierarchies (like realm, domain, sharpness, and more). Every smaller project I make helps me gather the skills to build this one day!
+
+- **Task / Note-Taker App:** A simple app I'm building and deploying using DevOps methodologies just to get a feel of real work-flows.
+
+---
+
+### 🛠️ My Toolbox & Experience
+- **Experience:** 3 years in Tech Support (L1 & L2 tickets) at BPO Global Services, plus billing & technical solutions for US clients at Vivint (English B1+).
+- **Strongest in:** Advanced Windows troubleshooting & Junior-level Next.js.
+- **Exploring / Entry-level:** SQL, JavaScript, Python, Linux & Bash, and basic macOS troubleshooting.
+
+---
+
+### 🌱 Life Beyond the Terminal
+- **Hobbies:** Reading & playing Volleyball 🏐📚
+- **My biggest time-wasting nemesis (Music):** Currently on repeat—*Movements, Between Friends, EDEN, PorchLight,* and *Nothing But Thieves*. 🎧
+
+Thanks for stopping by!!! 🚀
+
