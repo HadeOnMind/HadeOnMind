@@ -27,6 +27,8 @@ I'm currently shifting gears from troubleshooting to building, with my sights se
 ## Stats    
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=HadeOnMind&theme=dark)](https://git.io/streak-stats)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=HadeOnMind&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=HadeOnMind&langs_count=4&theme=dark)
+
 ## Links
 
 - [Linkeding](www.linkedin.com/in/jhojan-restrepo-pareja-a0b549351)🪏
@@ -34,6 +36,7 @@ I'm currently shifting gears from troubleshooting to building, with my sights se
 - [Bookshelf Project](next-bookshelf-umber.vercel.app)📖
 
 Thanks for stopping by!!! 🚀
+
 
 
 
